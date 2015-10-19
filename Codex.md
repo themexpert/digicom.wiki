@@ -1,0 +1,9 @@
+# Codex
+We will show some important things about digicom like:
+* How to create Overrides for Templates
+* How to create Category Templates Overrides
+* How to create Email Templates Overrides
+* How to extend DigiCom from core
+* How to build a payment plugin
+* How to build a plugin for DigiCom
+and some important tips also will be covered...
