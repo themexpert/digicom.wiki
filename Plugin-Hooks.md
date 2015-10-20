@@ -1,6 +1,8 @@
 # DigiCom Hooks
 All DigiCom Hooks will be listed here grouped by Admin or Site.
 
+**We have shown some hooks, but DigiCom also support all core Joomla! events. if anything missing please report an issue.**
+
 ## Admin Hooks:
 ##### Menu Hooks
 * `onDigicomAfterSidebarMenu` (sidebar right)
