@@ -1,6 +1,6 @@
 # Codex
 We will show some important things about digicom like:
-* [How to create Overrides for Templates](https://github.com/themexpert/digicom/wiki/_How-to-create-DigiCom-Templates-Override)
+* [How to create DigiCom Templates Override](https://github.com/themexpert/digicom/wiki/_How-to-create-DigiCom-Templates-Override)
 * How to create Category Templates Overrides
 * How to create Email Templates Overrides
 * How to extend DigiCom from core
