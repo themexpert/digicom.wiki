@@ -39,7 +39,20 @@ Joomla (root)
 ***
 ##### Note
 So now you can Override all kind of email templates or only you can change specific one if you want.
+
+##### Automatic Override System from Digicom Email Settings
+Go to Admin and Digicom Settings and change settings : 
+> `Digicom => Options => Configuration => Email Settings => * Email type`
+> `Email Type` can be : `new order`, `complete order` and so on.
+
+Under each type of email there are some settings and you have an option like this
+`Email Type` and `Show Template` 
+so select the type and click show template
+
+**Now you have options to override that specific email template**
+> To modify the template you must override the core, click here to create override.
+Click there and visit same settings and click again : Show Template, you will see guide about how to edit your email template.
+
 ***
 
 And you are done creating your first override of DigiCom Email template.
-
