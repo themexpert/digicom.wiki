@@ -23,3 +23,20 @@ attribs.xml
 ***
 
 Let me show you what in that xml file:
+```sh
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+  <fields name="attribs" label="COM_DIGICOM_PRODUCT_ATTR_TITLE">
+    <fieldset name="basic" label="COM_DIGICOM_PRODUCT_ATTR_TITLE">
+
+      <field name="sample" type="text" description="Test Desc" label="Test" />
+
+    </fieldset>
+
+  </fields>
+</form>
+```
+**Please note this line : `<field name="sample" type="text" description="Test Desc" label="Test" />`**
+Its example field to show you how it works. you can remove it and add your field there in Joomla! way.
+`Joomla! Way` means the way Joomla! Load XML.
+to know details about it please visit the [Standard_form_field_types](https://docs.joomla.org/Standard_form_field_types)
