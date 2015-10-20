@@ -37,6 +37,8 @@ Let me show you what in that xml file:
 </form>
 ```
 **Please note this line : `<field name="sample" type="text" description="Test Desc" label="Test" />`**
+
 Its example field to show you how it works. you can remove it and add your field there in Joomla! way.
+
 `Joomla! Way` means the way Joomla! Load XML.
 to know details about it please visit the [Standard_form_field_types](https://docs.joomla.org/Standard_form_field_types)
