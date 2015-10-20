@@ -1,0 +1,19 @@
+# How to extend DigiCom from core
+
+If we go to DigiCom Admin and try to create or edit and product then we have main two tabs
+```sh
+1. General
+2. Files Upload
+```
+Now for your design or presentation purpose you may want to add some more options to your product edit page and you also need to show them to your product page of your template. i'll show you how to do that. but before that you need to create a override of digicom default template. to do that follow the link
+
+[How to create DigiCom Templates override](https://github.com/themexpert/digicom/wiki/_How-to-create-DigiCom-Templates-Override)
+
+After you create your own template, go to that template location, you have created a sample xml file for you to quick start or to get started. find the file called
+```sh
+attribs.sample.xml
+```
+and rename it to
+```sh
+attribs.xml
+```
