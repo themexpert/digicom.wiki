@@ -17,3 +17,9 @@ and rename it to
 ```sh
 attribs.xml
 ```
+**Now visit your product edit page again and see :)**
+**Now you have a new tab called : `ATTRIBUTES`**
+
+***
+
+Let me show you what in that xml file:
