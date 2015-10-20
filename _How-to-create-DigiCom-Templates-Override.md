@@ -1,4 +1,4 @@
-# How to create Overrides for Templates
+# How to create DigiCom Templates Override
 
 First you need to understand the way DigiCom Templating works. Let me show you the template location and folder structure for default settings. 
 ```sh
