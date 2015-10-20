@@ -28,33 +28,12 @@ Joomla (root)
 |   |   |   |   |   ├── extensions (category template name)
 |   |   |   |   |   |   ├── ** Files under theme (4 files, see previous structure)
 ```
+We have created our first category template. now we need to change the category settings.
 
-And you are done creating your first override of DigiCom template.
+##### Category Settings  
+> `Digicom => Categories => Uncategorised(edit) => ALTERNATIVE TEMPLATE(options at sidebar right)`
 
-> Note : if you want to change the template name and want to use your one as default, then after creating the override you need to change the digicom global settings for default template. Go to Admin and Digicom Dashboard and change settings : 
-> `Digicom => Options => Configuration => Theme => Template`
+Go to your Digicom Admin `Category manager` and open/edit your category that you want to use new template. After you open the edit view: you have an option at your right side called
+`ALTERNATIVE TEMPLATE`
 
-##### Common Template structure in details
-```sh
-Joomla (root)
-├── components
-|   ├── com_digicom
-|   |   ├── templates
-|   |   |   ├── default
-|   |   |   |   ├── css
-|   |   |   |   |   ├── style.css
-|   |   |   |   |   ├── index.html
-|   |   |   |   ├── images
-|   |   |   |   |   ├── featured-badge.png
-|   |   |   |   |   ├── index.html
-|   |   |   |   ├── js
-|   |   |   |   |   ├── script.sample.js
-|   |   |   |   |   ├── index.html
-|   |   |   |   ├── less
-|   |   |   |   |   ├── style.less
-|   |   |   |   |   ├── index.html
-|   |   |   |   ├── gulpfile.js
-|   |   |   |   ├── package.json
-|   |   |   |   ├── index.html
-|   |   |   |   ├── theme files (*.php)
-```
+From dropdown select your new template and you are done. now do with your override template whatever you want.
