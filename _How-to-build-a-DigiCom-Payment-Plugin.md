@@ -44,3 +44,12 @@ folder : tmpl/default.php
 3. `paypal.php` main plugin file for joomla
 4. `paypal.xml` mian xml file to contain configuration fields and setup info
 
+to see the paypal.xml file please visit the link
+[paypal.xml](https://github.com/themexpert/digicom/blob/develop/src/plg_digicom_pay_paypal/paypal.xml)
+
+important thing is `group` is `digicom_pay`
+```sh
+<extension version="3.0" type="plugin" group="digicom_pay" method="upgrade">
+```
+rest thing is same as regular Joomla plugins
+
