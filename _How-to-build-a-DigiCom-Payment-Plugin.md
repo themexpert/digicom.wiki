@@ -62,9 +62,16 @@ require_once(dirname(__FILE__) . '/paypal/helper.php');
 you must use this method with your info. because we want our users to have quick access to the installed plugins. this method will allow admin users to see plugin status and direct edit link.
 
 2. `buildLayoutPath` and `buildLayout`
-these two methods will be used to prepare the view and template for that output.
+this two methods will be used to prepare the view and template for that output.
 
 3. `onDigicom_PayGetHTML`
-4. `onDigicom_PayProcesspayment`
-5. `translateResponse`
+this method will be used to control variables for view and load output template
+
+4. `onDigicom_PayProcessPayment`
+this method will be called with `$data` variable. this method will be called when a notification or post received from url. and it will be responsible to return the output to DigiCom to set the payment status, order status.
+
+5. `translateResponse` method and `translateResponse` variable 
+these are used to quick response status. but it can be skipped.
+
 6. `onDigicom_PayStorelog`
+its to store log for debuging purpose
