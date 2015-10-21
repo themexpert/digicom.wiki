@@ -53,3 +53,18 @@ important thing is `group` is `digicom_pay`
 ```
 rest thing is same as regular Joomla plugins
 
+### Some Method need to mention
+```sh
+// first load your autoloader or helper class
+require_once(dirname(__FILE__) . '/paypal/helper.php');
+```
+1. `onDigicomSidebarMenuItem`
+you must use this method with your info. because we want our users to have quick access to the installed plugins. this method will allow admin users to see plugin status and direct edit link.
+
+2. `buildLayoutPath` and `buildLayout`
+these two methods will be used to prepare the view and template for that output.
+
+3. `onDigicom_PayGetHTML`
+4. `onDigicom_PayProcesspayment`
+5. `translateResponse`
+6. `onDigicom_PayStorelog`
