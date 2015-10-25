@@ -69,6 +69,19 @@ this method will be used to control variables for view and load output template
 
 4. `onDigicom_PayProcessPayment`
 this method will be called with `$data` variable. this method will be called when a notification or post received from url. and it will be responsible to return the output to DigiCom to set the payment status, order status.
+```sh
+$result = array(
+	'order_id'		=> $data['custom'],
+	'transaction_id'	=> $data['txn_id'],
+	'buyer_email'		=> $data['payer_email'],
+	'status'		=> $payment_status,
+	'txn_type'		=> $data['txn_type'],
+	'total_paid_amt'	=> $data['mc_gross'],
+	'raw_data'		=> $data,
+	'processor'		=> 'paypal' //must provide unique processor name.
+);
+```
+you need to return this way the result of the payment.
 
 5. `translateResponse` method and `translateResponse` variable 
 these are used to quick response status. but it can be skipped.
